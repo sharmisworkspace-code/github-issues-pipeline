@@ -2,7 +2,7 @@
 
 An end-to-end incremental data pipeline: GitHub REST API → Databricks (raw → clean) → Snowflake (curated), orchestrated by a Databricks Job. An AI layer (Snowflake Cortex + an AI agent) is planned next.
 
-![Architecture](architecture.png)
+![Architecture](https://github.com/sharmisworkspace-code/github-issues-pipeline/blob/main/architecture.png?raw=true)
 
 ## Tech stack
 - Source: GitHub Issues REST API
